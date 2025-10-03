@@ -1,0 +1,11 @@
+C:\Users\kaku\source\repos\Domain\Domain\bin\Debug\net8.0\Domain.Entity.deps.json
+C:\Users\kaku\source\repos\Domain\Domain\bin\Debug\net8.0\Domain.Entity.dll
+C:\Users\kaku\source\repos\Domain\Domain\bin\Debug\net8.0\Domain.Entity.pdb
+C:\Users\kaku\source\repos\Domain\Domain\obj\Debug\net8.0\Domain.Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaku\source\repos\Domain\Domain\obj\Debug\net8.0\Domain.Entity.AssemblyInfoInputs.cache
+C:\Users\kaku\source\repos\Domain\Domain\obj\Debug\net8.0\Domain.Entity.AssemblyInfo.cs
+C:\Users\kaku\source\repos\Domain\Domain\obj\Debug\net8.0\Domain.Entity.csproj.CoreCompileInputs.cache
+C:\Users\kaku\source\repos\Domain\Domain\obj\Debug\net8.0\Domain.Entity.dll
+C:\Users\kaku\source\repos\Domain\Domain\obj\Debug\net8.0\refint\Domain.Entity.dll
+C:\Users\kaku\source\repos\Domain\Domain\obj\Debug\net8.0\Domain.Entity.pdb
+C:\Users\kaku\source\repos\Domain\Domain\obj\Debug\net8.0\ref\Domain.Entity.dll

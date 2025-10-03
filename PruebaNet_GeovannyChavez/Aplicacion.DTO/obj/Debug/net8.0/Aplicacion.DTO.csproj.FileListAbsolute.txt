@@ -1,0 +1,11 @@
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\bin\Debug\net8.0\Aplicacion.DTO.deps.json
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\bin\Debug\net8.0\Aplicacion.DTO.dll
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\bin\Debug\net8.0\Aplicacion.DTO.pdb
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\obj\Debug\net8.0\Aplicacion.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\obj\Debug\net8.0\Aplicacion.DTO.AssemblyInfoInputs.cache
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\obj\Debug\net8.0\Aplicacion.DTO.AssemblyInfo.cs
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\obj\Debug\net8.0\Aplicacion.DTO.csproj.CoreCompileInputs.cache
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\obj\Debug\net8.0\Aplicacion.DTO.dll
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\obj\Debug\net8.0\refint\Aplicacion.DTO.dll
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\obj\Debug\net8.0\Aplicacion.DTO.pdb
+C:\Users\kaku\source\repos\Domain\Aplicacion.DTO\obj\Debug\net8.0\ref\Aplicacion.DTO.dll

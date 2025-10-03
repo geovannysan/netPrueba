@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZgjN19jOA34=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kaku\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\kaku\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.0\\microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "C:\\Users\\kaku\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

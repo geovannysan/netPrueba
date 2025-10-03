@@ -1,0 +1,12 @@
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\bin\Debug\net8.0\Infraestructura.Data.deps.json
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\bin\Debug\net8.0\Infraestructura.Data.dll
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\bin\Debug\net8.0\Infraestructura.Data.pdb
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\Infraestructura.Data.csproj.AssemblyReference.cache
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\Infraestructura.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\Infraestructura.Data.AssemblyInfoInputs.cache
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\Infraestructura.Data.AssemblyInfo.cs
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\Infraestructura.Data.csproj.CoreCompileInputs.cache
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\Infraestructura.Data.dll
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\refint\Infraestructura.Data.dll
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\Infraestructura.Data.pdb
+C:\Users\kaku\source\repos\Domain\Infraestructura.Data\obj\Debug\net8.0\ref\Infraestructura.Data.dll

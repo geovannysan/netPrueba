@@ -1,0 +1,583 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kaku\\source\\repos\\Domain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|c:\\users\\kaku\\source\\repos\\domain\\infraestructura.repository\\repository\\commmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|solutionrelative:infraestructura.repository\\repository\\commmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.usecase\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|solutionrelative:aplicacion.usecase\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F8880B-E553-4D36-AB79-7BF2DA960F6A}|Infraestructura.Data\\Infraestructura.Data.csproj|c:\\users\\kaku\\source\\repos\\domain\\infraestructura.data\\adocontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F8880B-E553-4D36-AB79-7BF2DA960F6A}|Infraestructura.Data\\Infraestructura.Data.csproj|solutionrelative:infraestructura.data\\adocontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\controllers\\commercecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\controllers\\commercecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|c:\\users\\kaku\\source\\repos\\domain\\infraestructura.repository\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|solutionrelative:infraestructura.repository\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.usecase\\commerce\\commerceerrorusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|solutionrelative:aplicacion.usecase\\commerce\\commerceerrorusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.usecase\\commerce\\commerceusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|solutionrelative:aplicacion.usecase\\commerce\\commerceusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|c:\\users\\kaku\\source\\repos\\domain\\infraestructura.repository\\repository\\commererrorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|solutionrelative:infraestructura.repository\\repository\\commererrorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.usecase\\user\\userusecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|solutionrelative:aplicacion.usecase\\user\\userusecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.usecase\\user\\empleadosusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF214B87-6700-490B-8D4B-CC1D5B30736D}|Aplicacion.UseCase\\Aplicacion.UseCase.csproj|solutionrelative:aplicacion.usecase\\user\\empleadosusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67598DBF-C0D7-460F-B558-3613C2E78EB8}|Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.interfaces\\usecase\\icommerusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67598DBF-C0D7-460F-B558-3613C2E78EB8}|Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj|solutionrelative:aplicacion.interfaces\\usecase\\icommerusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67598DBF-C0D7-460F-B558-3613C2E78EB8}|Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.interfaces\\usecase\\igeneryusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67598DBF-C0D7-460F-B558-3613C2E78EB8}|Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj|solutionrelative:aplicacion.interfaces\\usecase\\igeneryusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|c:\\users\\kaku\\source\\repos\\domain\\infraestructura.repository\\repository\\uniofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|solutionrelative:infraestructura.repository\\repository\\uniofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|c:\\users\\kaku\\source\\repos\\domain\\infraestructura.repository\\repository\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|solutionrelative:infraestructura.repository\\repository\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67598DBF-C0D7-460F-B558-3613C2E78EB8}|Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.interfaces\\usecase\\icommenerrorusecas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67598DBF-C0D7-460F-B558-3613C2E78EB8}|Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj|solutionrelative:aplicacion.interfaces\\usecase\\icommenerrorusecas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|c:\\users\\kaku\\source\\repos\\domain\\infraestructura.repository\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|solutionrelative:infraestructura.repository\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67598DBF-C0D7-460F-B558-3613C2E78EB8}|Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.interfaces\\persistencia\\iempleadosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67598DBF-C0D7-460F-B558-3613C2E78EB8}|Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj|solutionrelative:aplicacion.interfaces\\persistencia\\iempleadosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\module\\addjwtsecurity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\module\\addjwtsecurity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\helpers\\appsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\helpers\\appsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20760CB2-0EA6-447D-B2D7-192A1177E76D}|Domain\\Domain.Entity.csproj|c:\\users\\kaku\\source\\repos\\domain\\domain\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20760CB2-0EA6-447D-B2D7-192A1177E76D}|Domain\\Domain.Entity.csproj|solutionrelative:domain\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5FCC161-E4CF-4CAA-B564-F87260CB2AD6}|Pruebas\\Aplicacion.TEST.csproj|c:\\users\\kaku\\source\\repos\\domain\\pruebas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E5FCC161-E4CF-4CAA-B564-F87260CB2AD6}|Pruebas\\Aplicacion.TEST.csproj|solutionrelative:pruebas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD8FCD9-CA57-449F-88CF-EB94F6C1C10F}|Transversal.coman\\Transversal.coman.csproj|c:\\users\\kaku\\source\\repos\\domain\\transversal.coman\\responsegenery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD8FCD9-CA57-449F-88CF-EB94F6C1C10F}|Transversal.coman\\Transversal.coman.csproj|solutionrelative:transversal.coman\\responsegenery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD8FCD9-CA57-449F-88CF-EB94F6C1C10F}|Transversal.coman\\Transversal.coman.csproj|c:\\users\\kaku\\source\\repos\\domain\\transversal.coman\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD8FCD9-CA57-449F-88CF-EB94F6C1C10F}|Transversal.coman\\Transversal.coman.csproj|solutionrelative:transversal.coman\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|c:\\users\\kaku\\source\\repos\\domain\\infraestructura.repository\\infraestructura.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7B1D0814-BCDC-4098-AE6B-F327D640CBBF}|Infraestructura.Repository\\Infraestructura.Repository.csproj|solutionrelative:infraestructura.repository\\infraestructura.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5FCC161-E4CF-4CAA-B564-F87260CB2AD6}|Pruebas\\Aplicacion.TEST.csproj|c:\\users\\kaku\\source\\repos\\domain\\pruebas\\userwebaplicatinfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5FCC161-E4CF-4CAA-B564-F87260CB2AD6}|Pruebas\\Aplicacion.TEST.csproj|solutionrelative:pruebas\\userwebaplicatinfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD8FCD9-CA57-449F-88CF-EB94F6C1C10F}|Transversal.coman\\Transversal.coman.csproj|c:\\users\\kaku\\source\\repos\\domain\\transversal.coman\\baseerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD8FCD9-CA57-449F-88CF-EB94F6C1C10F}|Transversal.coman\\Transversal.coman.csproj|solutionrelative:transversal.coman\\baseerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20760CB2-0EA6-447D-B2D7-192A1177E76D}|Domain\\Domain.Entity.csproj|c:\\users\\kaku\\source\\repos\\domain\\domain\\domain.entity.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20760CB2-0EA6-447D-B2D7-192A1177E76D}|Domain\\Domain.Entity.csproj|solutionrelative:domain\\domain.entity.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|c:\\users\\kaku\\source\\repos\\domain\\webapis\\webapis.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{1F09C68D-2ABD-4CB9-8D9D-1858B74734C7}|WebApis\\WebApis.csproj|solutionrelative:webapis\\webapis.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC06502-7886-4A88-8624-2DC6C95C2A59}|Aplicacion.DTO\\Aplicacion.DTO.csproj|c:\\users\\kaku\\source\\repos\\domain\\aplicacion.dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC06502-7886-4A88-8624-2DC6C95C2A59}|Aplicacion.DTO\\Aplicacion.DTO.csproj|solutionrelative:aplicacion.dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Configureservices.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\Configureservices.cs",
+              "RelativeDocumentMoniker": "Aplicacion.UseCase\\Configureservices.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\Configureservices.cs",
+              "RelativeToolTip": "Aplicacion.UseCase\\Configureservices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:54:58.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApis\\appsettings.json",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\appsettings.json",
+              "RelativeToolTip": "WebApis\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T02:53:04.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdoContex.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Data\\AdoContex.cs",
+              "RelativeDocumentMoniker": "Infraestructura.Data\\AdoContex.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Data\\AdoContex.cs",
+              "RelativeToolTip": "Infraestructura.Data\\AdoContex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:10:50.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmpleadosUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\User\\EmpleadosUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicacion.UseCase\\User\\EmpleadosUseCase.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\User\\EmpleadosUseCase.cs",
+              "RelativeToolTip": "Aplicacion.UseCase\\User\\EmpleadosUseCase.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA+wDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:45:46.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CommmeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\CommmeRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura.Repository\\Repository\\CommmeRepository.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\CommmeRepository.cs",
+              "RelativeToolTip": "Infraestructura.Repository\\Repository\\CommmeRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwDgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:13:57.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CommerceController.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Controllers\\CommerceController.cs",
+              "RelativeDocumentMoniker": "WebApis\\Controllers\\CommerceController.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Controllers\\CommerceController.cs",
+              "RelativeToolTip": "WebApis\\Controllers\\CommerceController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:03:41.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserUseCases.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\User\\UserUseCases.cs",
+              "RelativeDocumentMoniker": "Aplicacion.UseCase\\User\\UserUseCases.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\User\\UserUseCases.cs",
+              "RelativeToolTip": "Aplicacion.UseCase\\User\\UserUseCases.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T01:36:24.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommerceErrorUsecase.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\Commerce\\CommerceErrorUsecase.cs",
+              "RelativeDocumentMoniker": "Aplicacion.UseCase\\Commerce\\CommerceErrorUsecase.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\Commerce\\CommerceErrorUsecase.cs",
+              "RelativeToolTip": "Aplicacion.UseCase\\Commerce\\CommerceErrorUsecase.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwCIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:49:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConfigureServices.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\ConfigureServices.cs",
+              "RelativeDocumentMoniker": "Infraestructura.Repository\\ConfigureServices.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\ConfigureServices.cs",
+              "RelativeToolTip": "Infraestructura.Repository\\ConfigureServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:31:40.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CommerErrorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\CommerErrorRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura.Repository\\Repository\\CommerErrorRepository.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\CommerErrorRepository.cs",
+              "RelativeToolTip": "Infraestructura.Repository\\Repository\\CommerErrorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:52:37.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommerceUsecase.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\Commerce\\CommerceUsecase.cs",
+              "RelativeDocumentMoniker": "Aplicacion.UseCase\\Commerce\\CommerceUsecase.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.UseCase\\Commerce\\CommerceUsecase.cs",
+              "RelativeToolTip": "Aplicacion.UseCase\\Commerce\\CommerceUsecase.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAuwE0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:53:45.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICommerUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.Interfaces\\UseCase\\ICommerUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicacion.Interfaces\\UseCase\\ICommerUseCase.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.Interfaces\\UseCase\\ICommerUseCase.cs",
+              "RelativeToolTip": "Aplicacion.Interfaces\\UseCase\\ICommerUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:27:12.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmpleadosController.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Controllers\\EmpleadosController.cs",
+              "RelativeDocumentMoniker": "WebApis\\Controllers\\EmpleadosController.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Controllers\\EmpleadosController.cs",
+              "RelativeToolTip": "WebApis\\Controllers\\EmpleadosController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T02:11:45.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebApis\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebApis\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAEgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T00:57:55.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IGeneryUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.Interfaces\\UseCase\\IGeneryUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicacion.Interfaces\\UseCase\\IGeneryUseCase.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.Interfaces\\UseCase\\IGeneryUseCase.cs",
+              "RelativeToolTip": "Aplicacion.Interfaces\\UseCase\\IGeneryUseCase.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:34:18.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UniofWork.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\UniofWork.cs",
+              "RelativeDocumentMoniker": "Infraestructura.Repository\\Repository\\UniofWork.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\UniofWork.cs",
+              "RelativeToolTip": "Infraestructura.Repository\\Repository\\UniofWork.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:00:27.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmpleadoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\EmpleadoRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura.Repository\\Repository\\EmpleadoRepository.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\EmpleadoRepository.cs",
+              "RelativeToolTip": "Infraestructura.Repository\\Repository\\EmpleadoRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:23:25.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ICommenerrorUSecas.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.Interfaces\\UseCase\\ICommenerrorUSecas.cs",
+              "RelativeDocumentMoniker": "Aplicacion.Interfaces\\UseCase\\ICommenerrorUSecas.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.Interfaces\\UseCase\\ICommenerrorUSecas.cs",
+              "RelativeToolTip": "Aplicacion.Interfaces\\UseCase\\ICommenerrorUSecas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:54:35.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura.Repository\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "Infraestructura.Repository\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T01:06:51.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Program.cs",
+              "RelativeDocumentMoniker": "WebApis\\Program.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Program.cs",
+              "RelativeToolTip": "WebApis\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T02:30:35.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IEmpleadosRepository.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.Interfaces\\Persistencia\\IEmpleadosRepository.cs",
+              "RelativeDocumentMoniker": "Aplicacion.Interfaces\\Persistencia\\IEmpleadosRepository.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.Interfaces\\Persistencia\\IEmpleadosRepository.cs",
+              "RelativeToolTip": "Aplicacion.Interfaces\\Persistencia\\IEmpleadosRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:41:00.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Pruebas\\appsettings.json",
+              "RelativeDocumentMoniker": "Pruebas\\appsettings.json",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Pruebas\\appsettings.json",
+              "RelativeToolTip": "Pruebas\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T18:59:47.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddJwTSecurity.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Module\\AddJwTSecurity.cs",
+              "RelativeDocumentMoniker": "WebApis\\Module\\AddJwTSecurity.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Module\\AddJwTSecurity.cs",
+              "RelativeToolTip": "WebApis\\Module\\AddJwTSecurity.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAEEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T01:38:01.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppSetting.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Helpers\\AppSetting.cs",
+              "RelativeDocumentMoniker": "WebApis\\Helpers\\AppSetting.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\Helpers\\AppSetting.cs",
+              "RelativeToolTip": "WebApis\\Helpers\\AppSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T01:03:47.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Domain\\Users.cs",
+              "RelativeDocumentMoniker": "Domain\\Users.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Domain\\Users.cs",
+              "RelativeToolTip": "Domain\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T01:07:31.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ResponseGenery.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Transversal.coman\\ResponseGenery.cs",
+              "RelativeDocumentMoniker": "Transversal.coman\\ResponseGenery.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Transversal.coman\\ResponseGenery.cs",
+              "RelativeToolTip": "Transversal.coman\\ResponseGenery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:38:16.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Transversal.coman\\Response.cs",
+              "RelativeDocumentMoniker": "Transversal.coman\\Response.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Transversal.coman\\Response.cs",
+              "RelativeToolTip": "Transversal.coman\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:38:27.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Infraestructura.Repository.csproj",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Infraestructura.Repository.csproj",
+              "RelativeDocumentMoniker": "Infraestructura.Repository\\Infraestructura.Repository.csproj",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Infraestructura.Repository\\Infraestructura.Repository.csproj",
+              "RelativeToolTip": "Infraestructura.Repository\\Infraestructura.Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-28T19:00:37.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserWebAplicatinFactory.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Pruebas\\UserWebAplicatinFactory.cs",
+              "RelativeDocumentMoniker": "Pruebas\\UserWebAplicatinFactory.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Pruebas\\UserWebAplicatinFactory.cs",
+              "RelativeToolTip": "Pruebas\\UserWebAplicatinFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T02:37:06.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Aplicacion.DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Aplicacion.DTO\\UserDTO.cs",
+              "RelativeToolTip": "Aplicacion.DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T01:35:09.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BaseError.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Transversal.coman\\BaseError.cs",
+              "RelativeDocumentMoniker": "Transversal.coman\\BaseError.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Transversal.coman\\BaseError.cs",
+              "RelativeToolTip": "Transversal.coman\\BaseError.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T01:05:31.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Domain.Entity.csproj",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\Domain\\Domain.Entity.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.Entity.csproj",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\Domain\\Domain.Entity.csproj",
+              "RelativeToolTip": "Domain\\Domain.Entity.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T00:05:41.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApis\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApis\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:13:41.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "WebApis.http",
+              "DocumentMoniker": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\WebApis.http",
+              "RelativeDocumentMoniker": "WebApis\\WebApis.http",
+              "ToolTip": "C:\\Users\\kaku\\source\\repos\\Domain\\WebApis\\WebApis.http",
+              "RelativeToolTip": "WebApis\\WebApis.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-18T03:13:10.533Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
