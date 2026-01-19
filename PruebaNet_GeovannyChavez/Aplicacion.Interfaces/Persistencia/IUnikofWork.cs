@@ -1,17 +1,17 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Data;
 
 namespace Aplicacion.Interfaces.Persistencia
 {
-    public interface IUnikofWork:IDisposable
+    public interface IUnikofWork : IDisposable
     {
-        IUserRespository Users {  get; }
-        IEmpleadosRepository Empleados { get; }
-        public ICommerceRepository Commerce { get; }
+        IUserRespository Users { get; }
+        IClienteRepository Clientes { get; }
+        IPedidoRepository Pedidos { get; }
+        IPedidoItemRepository PedidoItems { get; }
+        IProductoRepository Productos { get; }
 
-        public ICommerceErrorRepository CommerceError { get; }
+        IDbTransaction BeginTransaction();
+        void Commit();
+        void Rollback();
     }
 }

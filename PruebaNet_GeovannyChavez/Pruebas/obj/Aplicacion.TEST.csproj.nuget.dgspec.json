@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Pruebas\\Aplicacion.TEST.csproj": {}
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Pruebas\\Aplicacion.TEST.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj",
         "projectName": "Aplicacion.DTO",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -43,7 +43,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -64,24 +65,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj",
         "projectName": "Aplicacion.Interfaces",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -96,14 +97,14 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj"
               },
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj"
               },
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj"
               }
             }
           }
@@ -117,7 +118,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -138,24 +140,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj",
         "projectName": "Aplicacion.UseCase",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -170,11 +172,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj"
               },
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj"
               }
             }
           }
@@ -188,7 +190,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -219,24 +222,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj",
         "projectName": "Domain.Entity",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Domain\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Domain\\Domain.Entity.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -262,7 +265,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -283,24 +287,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj",
         "projectName": "Infraestructura.Data",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -326,7 +330,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -361,24 +366,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj",
         "projectName": "Infraestructura.Repository",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -393,11 +398,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj"
               },
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Data\\Infraestructura.Data.csproj"
               }
             }
           }
@@ -411,7 +416,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -438,24 +444,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Pruebas\\Aplicacion.TEST.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Pruebas\\Aplicacion.TEST.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Pruebas\\Aplicacion.TEST.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Pruebas\\Aplicacion.TEST.csproj",
         "projectName": "Aplicacion.TEST",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Pruebas\\Aplicacion.TEST.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Pruebas\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Pruebas\\Aplicacion.TEST.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Pruebas\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -470,8 +476,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj"
               }
             }
           }
@@ -485,7 +491,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -512,24 +519,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj",
         "projectName": "Transversal.coman",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Transversal.coman\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Transversal.coman\\Transversal.coman.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Transversal.coman\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -555,7 +562,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -576,24 +584,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj": {
+    "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj",
+        "projectUniqueName": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj",
         "projectName": "WebApis",
-        "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj",
-        "packagesPath": "C:\\Users\\kaku\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\WebApis\\obj\\",
+        "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\WebApis\\WebApis.csproj",
+        "packagesPath": "C:\\Users\\geovanny.chavez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\WebApis\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kaku\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\geovanny.chavez\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -608,17 +616,17 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.DTO\\Aplicacion.DTO.csproj"
               },
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.Interfaces\\Aplicacion.Interfaces.csproj"
               },
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Aplicacion.UseCase\\Aplicacion.UseCase.csproj"
               },
-              "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj": {
-                "projectPath": "C:\\Users\\kaku\\source\\repos\\Domain\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj"
+              "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj": {
+                "projectPath": "C:\\Users\\geovanny.chavez\\netPrueba\\PruebaNet_GeovannyChavez\\Infraestructura.Repository\\Infraestructura.Repository.csproj"
               }
             }
           }
@@ -632,7 +640,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -669,15 +678,15 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Runtime.linux-x64",
-              "version": "[8.0.15, 8.0.15]"
+              "version": "[8.0.21, 8.0.21]"
             },
             {
               "name": "Microsoft.NETCore.App.Host.linux-x64",
-              "version": "[8.0.15, 8.0.15]"
+              "version": "[8.0.21, 8.0.21]"
             },
             {
               "name": "Microsoft.NETCore.App.Runtime.linux-x64",
-              "version": "[8.0.15, 8.0.15]"
+              "version": "[8.0.21, 8.0.21]"
             }
           ],
           "frameworkReferences": {
@@ -688,7 +697,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.408/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       },
       "runtimes": {

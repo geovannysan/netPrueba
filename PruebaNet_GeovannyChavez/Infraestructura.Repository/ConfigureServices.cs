@@ -11,9 +11,10 @@ namespace Infraestructura.Repository
             services.AddSingleton<AdoContex>();
 
             services.AddScoped<IUserRespository, UserRepository>();
-            services.AddScoped<IEmpleadosRepository,EmpleadoRepository>();
-            services.AddScoped<ICommerceRepository, CommmeRepository>();
-            services.AddScoped<ICommerceErrorRepository, CommerErrorRepository>();
+            services.AddScoped<IPedidoItemRepository,PedidoItemRepository>();
+            services.AddScoped<IProductoRepository, ProductoRepository>();
+            services.AddScoped<IPedidoRepository, IPedidoRepository>();
+            services.AddScoped<IClienteRepository, ClienteRepository>();
             services.AddScoped<IUnikofWork, UniofWork>();
             return services;
         }

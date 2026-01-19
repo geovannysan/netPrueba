@@ -1,0 +1,56 @@
+-- Tabla Users
+CREATE TABLE Users (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Name NVARCHAR(100) NOT NULL,
+    Email NVARCHAR(100) NOT NULL,
+    PasswordHash NVARCHAR(255) NOT NULL,
+    TockenVersion INT NOT NULL DEFAULT 0,
+    Profile NVARCHAR(50),
+    CreatedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    UpdatedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
+);
+
+-- Tabla Cliente
+CREATE TABLE Cliente (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    UserId INT NULL,
+    Nombre NVARCHAR(100) NOT NULL,
+    Apellido NVARCHAR(100) NOT NULL,
+    Documento NVARCHAR(50) NOT NULL,
+    Telefono NVARCHAR(50),
+    Email NVARCHAR(100),
+    Activo BIT NOT NULL DEFAULT 1,
+    CreatedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    UpdatedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    CONSTRAINT FK_Cliente_Users FOREIGN KEY (UserId) REFERENCES Users(Id)
+);
+
+-- Tabla Producto
+CREATE TABLE Producto (
+    ProductoId INT IDENTITY(1,1) PRIMARY KEY,
+    Nombre NVARCHAR(150) NOT NULL,
+    Descripcion NVARCHAR(500),
+    Precio DECIMAL(18,2) NOT NULL,
+    Stock INT NOT NULL
+);
+
+-- Tabla Pedido
+CREATE TABLE Pedido (
+    PedidoId INT IDENTITY(1,1) PRIMARY KEY,
+    ClienteId INT NOT NULL,
+    FechaPedido DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    Estado NVARCHAR(50) NOT NULL DEFAULT 'PENDIENTE',
+    CONSTRAINT FK_Pedido_Cliente FOREIGN KEY (ClienteId) REFERENCES Cliente(Id)
+);
+
+-- Tabla PedidoItem
+CREATE TABLE PedidoItem (
+    PedidoItemId INT IDENTITY(1,1) PRIMARY KEY,
+    PedidoId INT NOT NULL,
+    ProductoId INT NOT NULL,
+    Cantidad INT NOT NULL,
+    PrecioUnitario DECIMAL(18,2) NOT NULL,
+    Total AS (Cantidad * PrecioUnitario) PERSISTED,
+    CONSTRAINT FK_PedidoItem_Pedido FOREIGN KEY (PedidoId) REFERENCES Pedido(PedidoId),
+    CONSTRAINT FK_PedidoItem_Producto FOREIGN KEY (ProductoId) REFERENCES Producto(ProductoId)
+);

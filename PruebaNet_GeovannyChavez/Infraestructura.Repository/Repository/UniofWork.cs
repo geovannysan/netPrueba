@@ -1,28 +1,59 @@
-﻿
-using Aplicacion.Interfaces.Persistencia;
+﻿using Aplicacion.Interfaces.Persistencia;
+using Infraestructura.Data;
+using System.Data;
+
 namespace Infraestructura.Repository.Repository
 {
     public class UniofWork : IUnikofWork
     {
+        private readonly IDbConnection _connection;
+        private IDbTransaction? _transaction;
 
-
+       
         public IUserRespository Users { get; }
+       public IClienteRepository Clientes { get; }
+        public IPedidoRepository Pedidos { get; }
+        public IPedidoItemRepository PedidoItems { get; }
+      public  IProductoRepository Productos { get; }
 
-        public IEmpleadosRepository Empleados { get; }
-        public ICommerceRepository Commerce { get; }
-        public ICommerceErrorRepository CommerceError { get; }
-
-        public UniofWork(IUserRespository unickofwork,IEmpleadosRepository empleadosRepository,ICommerceRepository commerceRepository,ICommerceErrorRepository commerceError)
+        public UniofWork(
+            AdoContex context,
+            IUserRespository userRepository,
+            IClienteRepository clienteRepository,
+            IPedidoRepository pedidoRepository,
+            IPedidoItemRepository pedidoItemRepository,
+            IProductoRepository productoRepository)
         {
-            Users = unickofwork;
-            Empleados = empleadosRepository;
-            Commerce = commerceRepository;
-            CommerceError = commerceError;
+            _connection = context.GetConnectionString();
+            _connection.Open();
+
+            Users = userRepository;
+            Clientes = clienteRepository;
+            Pedidos = pedidoRepository;
+            PedidoItems = pedidoItemRepository;
+            Productos = productoRepository;
+        }
+
+        public IDbTransaction BeginTransaction()
+        {
+            _transaction = _connection.BeginTransaction();
+            return _transaction;
+        }
+
+        public void Commit()
+        {
+            _transaction?.Commit();
+        }
+
+        public void Rollback()
+        {
+            _transaction?.Rollback();
         }
 
         public void Dispose()
         {
-            GC.SuppressFinalize(this);
+            _transaction?.Dispose();
+            _connection?.Dispose();
         }
     }
 }

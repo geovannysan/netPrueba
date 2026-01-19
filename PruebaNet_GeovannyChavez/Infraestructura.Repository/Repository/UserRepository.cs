@@ -1,8 +1,6 @@
 ﻿using Infraestructura.Data;
 using Domain;
 using Aplicacion.Interfaces.Persistencia;
-using System.Reflection.PortableExecutable;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Infraestructura.Repository.Repository
 {
