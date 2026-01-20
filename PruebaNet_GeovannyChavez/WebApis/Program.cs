@@ -11,14 +11,6 @@ builder.Services.AddJWTSecuritys(builder.Configuration);
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
-//builder.Services.AddCors(op =>
-//{
-//    op.AddPolicy("cors", policy =>
-//    {
-//        policy.AllowAnyOrigin();
-//        policy.AllowAnyHeader();
-//        policy.AllowAnyMethod();
-//    });
 //});
 builder.Services.AddCors(options =>
 {

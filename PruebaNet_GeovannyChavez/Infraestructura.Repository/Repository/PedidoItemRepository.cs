@@ -41,11 +41,11 @@ namespace Infraestructura.Repository.Repository
             command.Transaction = transaction;
 
             command.CommandText = @"
-    INSERT INTO PedidoItem
-    (Id, PedidoId, ProductoId, Cantidad, PrecioUnitario)
-    VALUES
-    (@Id, @PedidoId, @ProductoId, @Cantidad, @PrecioUnitario)
-";
+                INSERT INTO PedidoItem
+                (Id, PedidoId, ProductoId, Cantidad, PrecioUnitario)
+                VALUES
+                (@Id, @PedidoId, @ProductoId, @Cantidad, @PrecioUnitario)
+            ";
 
             command.Parameters.Add(new SqlParameter("@Id", entity.PedidoItemId));
             command.Parameters.Add(new SqlParameter("@PedidoId", entity.PedidoId));
